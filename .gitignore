@@ -1,0 +1,19 @@
+# Build
+[Bb]in/
+[Oo]bj/
+publish/
+
+# IDE
+.vs/
+.idea/
+.vscode/
+
+# Runtime data
+.codeexplorer/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# AI
+.claude/

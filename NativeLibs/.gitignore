@@ -1,0 +1,5 @@
+out/
+[Bb]in/
+[Oo]bj/
+
+*.obj

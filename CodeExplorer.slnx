@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="NativeLibs/NativeLibs.csproj" />
+  <Project Path="CodeExplorer/CodeExplorer.csproj" />
+  <Project Path="tests/CodeExplorer.Tests/CodeExplorer.Tests.csproj" />
+  <Project Path="tools/membench/membench.csproj" />
+</Solution>

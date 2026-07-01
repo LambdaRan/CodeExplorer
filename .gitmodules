@@ -1,0 +1,27 @@
+[submodule "NativeLibs/submodule/tree-sitter"]
+	path = NativeLibs/submodule/tree-sitter
+	url = https://github.com/tree-sitter/tree-sitter
+[submodule "NativeLibs/submodule/tree-sitter-typescript"]
+	path = NativeLibs/submodule/tree-sitter-typescript
+	url = https://github.com/tree-sitter/tree-sitter-typescript
+[submodule "NativeLibs/submodule/tree-sitter-python"]
+	path = NativeLibs/submodule/tree-sitter-python
+	url = https://github.com/tree-sitter/tree-sitter-python
+[submodule "NativeLibs/submodule/tree-sitter-go"]
+	path = NativeLibs/submodule/tree-sitter-go
+	url = https://github.com/tree-sitter/tree-sitter-go
+[submodule "NativeLibs/submodule/tree-sitter-rust"]
+	path = NativeLibs/submodule/tree-sitter-rust
+	url = https://github.com/tree-sitter/tree-sitter-rust
+[submodule "NativeLibs/submodule/tree-sitter-c-sharp"]
+	path = NativeLibs/submodule/tree-sitter-c-sharp
+	url = https://github.com/tree-sitter/tree-sitter-c-sharp
+[submodule "NativeLibs/submodule/tree-sitter-c"]
+	path = NativeLibs/submodule/tree-sitter-c
+	url = https://github.com/tree-sitter/tree-sitter-c
+[submodule "NativeLibs/submodule/tree-sitter-cpp"]
+	path = NativeLibs/submodule/tree-sitter-cpp
+	url = https://github.com/tree-sitter/tree-sitter-cpp
+[submodule "NativeLibs/submodule/tree-sitter-lua"]
+	path = NativeLibs/submodule/tree-sitter-lua
+	url = https://github.com/tree-sitter-grammars/tree-sitter-lua

@@ -1,0 +1,22 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <RootNamespace>CodeExplorer.NativeLibs</RootNamespace>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <EnableDefaultItems>false</EnableDefaultItems>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
+    <NoWarn>CS2008</NoWarn>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="build\build-all.bat" />
+    <None Include="build\build-all.sh" />
+  </ItemGroup>
+
+  <Target Name="BuildNativeLibs" BeforeTargets="Build" Condition="'$(SkipNativeBuild)' != 'true'">
+    <Exec Command="build\build-all.bat" Condition="$([MSBuild]::IsOSPlatform('Windows'))" />
+    <Exec Command="bash build/build-all.sh" Condition="!$([MSBuild]::IsOSPlatform('Windows'))" />
+  </Target>
+
+</Project>
